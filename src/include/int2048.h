@@ -27,6 +27,8 @@ private:
   friend int compare_abs(const std::vector<int> &a, const std::vector<int> &b);
   friend std::vector<int> add_abs(const std::vector<int> &a, const std::vector<int> &b);
   friend std::vector<int> subtract_abs(const std::vector<int> &a, const std::vector<int> &b);
+  friend std::vector<int> multiply_abs(const std::vector<int> &a, const std::vector<int> &b);
+  friend std::vector<int> divide_abs(const std::vector<int> &a, const std::vector<int> &b);
   friend void remove_leading_zeros(std::vector<int> &digits);
 
 public:
