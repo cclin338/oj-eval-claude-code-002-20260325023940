@@ -19,7 +19,16 @@
 
 namespace sjtu {
 class int2048 {
-  // todo
+private:
+  std::vector<int> digits;  // digits stored in reverse order (LSB at index 0)
+  bool is_negative;
+
+  // Helper functions
+  friend int compare_abs(const std::vector<int> &a, const std::vector<int> &b);
+  friend std::vector<int> add_abs(const std::vector<int> &a, const std::vector<int> &b);
+  friend std::vector<int> subtract_abs(const std::vector<int> &a, const std::vector<int> &b);
+  friend void remove_leading_zeros(std::vector<int> &digits);
+
 public:
   // Constructors
   int2048();
